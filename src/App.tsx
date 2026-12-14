@@ -81,17 +81,21 @@ function App() {
           location="Ottawa, Ontario"
           desc={
             <>
-              I am currently working at Telesat on the Lightspeed project, the
-              most advanced and capable LEO network in the world. I am excited
-              to collaborate with the Lightspeed team to redefine global
-              satellite connectivity by providing ubiquitous, affordable
-              broadband links with fiber-like speeds. In my role, I lead the
-              front-end development of production applications for Sales
-              Engineers using Angular, TypeScript, and Material UI components.
-              Additionally, I contribute to back-end microservice development
-              with Java, GraphQL, and Quarkus. Beyond development, I manage
-              deployments for production and staging environments using
-              Kubernetes and Azure.
+              I currently work at Telesat on the Lightspeed project,
+              contributing to the development of one of the world's most
+              advanced Low Earth Orbit (LEO) satellite networks. I lead the
+              front-end architecture and development of production applications
+              for both Sales Engineering and customer-facing platforms,
+              leveraging React, Angular, TypeScript, and modern UI frameworks.
+              Beyond front-end development, I take on technical leadership
+              across backend services, microservice integrations, and platform
+              infrastructure, working with Go, Java, Python, Kafka, and various
+              database technologies. I also serve as a DevOps lead, managing and
+              improving deployment workflows across production and staging
+              environments using Kubernetes, Helm, FluxCD, and Azure. In
+              addition, I drive cross-service architecture and integration
+              efforts, contribute to technical decisions, and mentor engineers
+              across development teams.
             </>
           }
         />
